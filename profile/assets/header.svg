@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" aria-labelledby="t d"><title id="t">Split Directive</title><desc id="d">A cooperative heist game for three players, where each one sees only part of the problem. Built in Unreal Engine 5, coming to Steam. An animated floor plan shows the heist: the Field Agent walks in, the Hacker opens the doors and switches the lasers off, the Mastermind's drone watches, and the loot is carried out.</desc><defs><symbol id="i-mastermind" viewBox="0 0 24 24"><path d="M6.4 5 12 10.6 17.6 5 19 6.4 13.4 12l5.6 5.6-1.4 1.4-5.6-5.6L6.4 19 5 17.6l5.6-5.6L5 6.4z"/><path d="M10.5 9.2h3a1.3 1.3 0 0 1 1.3 1.3v3a1.3 1.3 0 0 1-1.3 1.3h-3a1.3 1.3 0 0 1-1.3-1.3v-3a1.3 1.3 0 0 1 1.3-1.3z"/><path fill-rule="evenodd" d="M5.5 1.5a4 4 0 1 1 0 8 4 4 0 0 1 0-8zm0 2a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM18.5 1.5a4 4 0 1 1 0 8 4 4 0 0 1 0-8zm0 2a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM5.5 14.5a4 4 0 1 1 0 8 4 4 0 0 1 0-8zm0 2a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM18.5 14.5a4 4 0 1 1 0 8 4 4 0 0 1 0-8zm0 2a2 2 0 1 0 0 4 2 2 0 0 0 0-4z"/></symbol><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#0a0e17"/></linearGradient><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#ffffff" stroke-opacity=".035"/></pattern><linearGradient id="scan" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.05"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><filter id="glow" filterUnits="userSpaceOnUse" x="0" y="0" width="900" height="300"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><clipPath id="frame"><rect x="1" y="1" width="898" height="298" rx="20"/></clipPath><clipPath id="type-0"><rect class="type" style="animation-delay:0.0s" x="64" y="118" width="360" height="30"/></clipPath><clipPath id="type-1"><rect class="type" style="animation-delay:4.0s" x="64" y="118" width="360" height="30"/></clipPath><clipPath id="type-2"><rect class="type" style="animation-delay:8.0s" x="64" y="118" width="360" height="30"/></clipPath><clipPath id="type-3"><rect class="type" style="animation-delay:12.0s" x="64" y="118" width="360" height="30"/></clipPath></defs><style>
+    text { font-family: ui-sans-serif, -apple-system, "Segoe UI", Ubuntu, "Helvetica Neue", Arial, sans-serif; }
+    .h1, .kicker, .title, .meta, .more, .tag, .pill, .status, .mono { font-family: ui-monospace, "JetBrains Mono", "SFMono-Regular", Menlo, Consolas, monospace; }
+
+    .h1 { font-size: 22px; font-weight: 700; letter-spacing: 6px; fill: #e8ecf2; }
+    .kicker { font-size: 11px; letter-spacing: 2.5px; fill: #8a97ad; font-weight: 600; }
+    .status { font-size: 11px; letter-spacing: 1.5px; fill: #8a97ad; }
+    .title { font-size: 15px; font-weight: 700; letter-spacing: 2px; fill: #e8ecf2; }
+    .meta { font-size: 11px; letter-spacing: 1.5px; font-weight: 600; }
+    .role, .body { font-size: 13px; fill: #c9d2e0; }
+    .label { font-size: 13px; fill: #e8ecf2; font-weight: 500; }
+    .more { font-size: 12px; font-weight: 600; letter-spacing: 1px; }
+    .tag { font-size: 10px; letter-spacing: 2px; fill: #8a97ad; font-weight: 600; }
+    .pill { font-size: 9.5px; letter-spacing: 1px; font-weight: 700; }
+
+    .card { fill: #0f1724; stroke-opacity: .45; stroke-width: 1.2; }
+    .chip-bg { fill: #ffffff; fill-opacity: .045; stroke: #ffffff; stroke-opacity: .08; }
+    .chip-more { fill: none; stroke-dasharray: 4 4; stroke-opacity: .7; }
+
+    .ping {
+      transform-box: fill-box; transform-origin: center;
+      animation: ping 2s ease-out infinite;
+    }
+    .trace { fill: none; stroke-width: 1.2; stroke-linejoin: round; opacity: .18; }
+    .eq {
+      transform-box: fill-box; transform-origin: center;
+      animation: eq 1s ease-in-out infinite alternate;
+    }
+    .in { opacity: 0; animation: in .6s ease-out forwards; }
+    .sweep { animation: sweep 6s ease-in-out infinite; }
+    .travel {
+      fill: none; stroke-width: 2; stroke-linecap: round;
+      stroke-dasharray: 12 112;
+      animation: travel 5s linear infinite;
+    }
+
+    @keyframes ping {
+      0% { transform: scale(1); opacity: .9; }
+      100% { transform: scale(3.2); opacity: 0; }
+    }
+    @keyframes travel { from { stroke-dashoffset: 12; } to { stroke-dashoffset: -100; } }
+    @keyframes eq { from { transform: scaleY(.25); } to { transform: scaleY(1); } }
+    @keyframes in {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: none; }
+    }
+    @keyframes sweep {
+      0% { transform: translateY(-140px); }
+      100% { transform: translateY(440px); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+      .in, .lead { opacity: 1 !important; }
+      .packet { display: none; }
+    }
+    .name { font-size: 38px; font-weight: 800; letter-spacing: -.5px; }
+    .tagline { font-size: 17px; font-weight: 600; fill: #e8ecf2; }
+    .room { font-size: 9.5px; letter-spacing: 2px; fill: #8a97ad; opacity: .7; }
+    .door-id { font-size: 9.5px; fill: #8a97ad; }
+    .rule { fill: none; stroke-width: 1.5; opacity: .5; }
+
+    .type {
+      transform-box: fill-box; transform-origin: left;
+      animation: type 16.0s steps(30) infinite;
+    }
+    .door, .laser, .loot {
+      animation-duration: 12.0s;
+      animation-iteration-count: infinite;
+    }
+    .door-a { fill: #ff3b3b; animation-name: door-a; }
+    .door-b { fill: #ff3b3b; animation-name: door-b; }
+    .laser { animation-name: laser; }
+    .loot { animation-name: loot; }
+    .cam {
+      transform-origin: 838px 88px;
+      animation: cam 3.5s ease-in-out infinite alternate;
+    }
+
+    @keyframes type {
+      0% { transform: scaleX(0); }
+      8.8% { transform: scaleX(1); }
+      100% { transform: scaleX(1); }
+    }
+    @keyframes cam { from { transform: rotate(-14deg); } to { transform: rotate(16deg); } }
+    @keyframes door-a { 0%, 23.2% { fill: #ff3b3b; } 23.3%, 94.9% { fill: #5ce08a; } 95.0%, 100% { fill: #ff3b3b; } }
+    @keyframes door-b { 0%, 46.6% { fill: #ff3b3b; } 46.7%, 94.9% { fill: #5ce08a; } 95.0%, 100% { fill: #ff3b3b; } }
+    @keyframes laser { 0%, 29.9% { opacity: 1; } 30.0%, 49.9% { opacity: 0.06; } 50.0%, 100% { opacity: 1; } }
+    @keyframes loot { 0%, 56.6% { opacity: 1; } 56.7%, 95.8% { opacity: 0; } 95.8%, 100% { opacity: 1; } }
+
+    .tagline-slot { opacity: 0; animation: tagline-slot 16.0s infinite; }@keyframes tagline-slot { 0% { opacity: 0; } 2.00% { opacity: 1; } 23.00% { opacity: 1; } 25.00% { opacity: 0; } 100% { opacity: 0; } }</style><g clip-path="url(#frame)"><rect width="900" height="300" fill="url(#bg)"/><rect width="900" height="300" fill="url(#grid)"/><rect class="sweep" x="0" y="0" width="900" height="120" fill="url(#scan)"/></g><rect x="1" y="1" width="898" height="298" rx="20" fill="none" stroke="#3a4456"/><text x="40" y="52" class="kicker">&gt; co-op heist · 3 players · pre-alpha</text><text x="38" y="100" class="name" fill="#e8ecf2">SPLIT DIRECTIVE</text><text x="40" y="139" class="mono" font-size="17" fill="#5ce08a">$</text><g class="tagline-slot lead" style="animation-delay:0.0s"><text x="64" y="139" class="tagline mono" clip-path="url(#type-0)">three players. one heist.</text></g><g class="tagline-slot" style="animation-delay:4.0s"><text x="64" y="139" class="tagline mono" clip-path="url(#type-1)">nobody can finish alone.</text></g><g class="tagline-slot" style="animation-delay:8.0s"><text x="64" y="139" class="tagline mono" clip-path="url(#type-2)">the crew wins by talking.</text></g><g class="tagline-slot" style="animation-delay:12.0s"><text x="64" y="139" class="tagline mono" clip-path="url(#type-3)">lasers. sensors. locked doors.</text></g><text x="40" y="190" class="body" font-size="14.5">A cooperative heist game for three players,</text><text x="40" y="211" class="body" font-size="14.5">where each one sees only part of the problem.</text><text x="40" y="232" class="body" font-size="14.5">Built in Unreal Engine 5, coming to Steam.</text><linearGradient id="crew" gradientUnits="userSpaceOnUse" x1="40" x2="420" y1="0" y2="0"><stop offset="0" stop-color="#ffb13b"/><stop offset="0.33" stop-color="#ffb13b"/><stop offset="0.33" stop-color="#5ce08a"/><stop offset="0.67" stop-color="#5ce08a"/><stop offset="0.67" stop-color="#4fd6ff"/><stop offset="1" stop-color="#4fd6ff"/></linearGradient><path d="M40.0 262 H420.0" pathLength="100" class="travel" stroke="url(#crew)" filter="url(#glow)"/><path d="M40 262 H420" class="rule" stroke="url(#crew)"/><rect x="440" y="30" width="424" height="242" rx="14" class="card" stroke="#4fd6ff"/><path d="M440 64 h424" stroke="#ffffff" stroke-opacity=".07"/><text x="458" y="51" class="meta" fill="#8a97ad">SECURITY FEED · FLOOR 2</text><circle cx="797.6" cy="47" r="4" fill="#ff3b3b"/><circle cx="797.6" cy="47" r="4" fill="none" stroke="#ff3b3b" class="ping"/><text x="846" y="51" text-anchor="end" class="meta" fill="#ff3b3b">LIVE</text><path d="M458 80 H846 V200 M846 230 V256 H510 M480 256 H458 V80" fill="none" stroke="#5b6b80" stroke-width="2.5" stroke-linecap="square"/><path d="M596 80 V150 M596 180 V256" fill="none" stroke="#5b6b80" stroke-width="2.5" stroke-linecap="square"/><path d="M726 80 V200 M726 230 V256" fill="none" stroke="#5b6b80" stroke-width="2.5" stroke-linecap="square"/><text x="466" y="96" class="room mono">LOBBY</text><text x="604" y="96" class="room mono">HALL</text><text x="734" y="96" class="room mono">VAULT</text><rect x="594" y="150" width="4" height="30" rx="1" class="door door-a"/><text x="602" y="146" class="door-id mono">2A</text><rect x="724" y="200" width="4" height="30" rx="1" class="door door-b"/><text x="732" y="196" class="door-id mono">2B</text><g class="laser"><path d="M636 84 V252" stroke="#ff3b3b" stroke-width="1.5" filter="url(#glow)"/><circle cx="636" cy="84" r="2" fill="#ff3b3b"/><circle cx="636" cy="252" r="2" fill="#ff3b3b"/><path d="M661 84 V252" stroke="#ff3b3b" stroke-width="1.5" filter="url(#glow)"/><circle cx="661" cy="84" r="2" fill="#ff3b3b"/><circle cx="661" cy="252" r="2" fill="#ff3b3b"/><path d="M686 84 V252" stroke="#ff3b3b" stroke-width="1.5" filter="url(#glow)"/><circle cx="686" cy="84" r="2" fill="#ff3b3b"/><circle cx="686" cy="252" r="2" fill="#ff3b3b"/></g><g class="cam"><path d="M838 88 L778 156 L812 166 Z" fill="#ff3b3b" fill-opacity=".12"/><rect x="833" y="85" width="10" height="6" rx="2" fill="#ff3b3b"/></g><g class="loot"><path d="M800 207 L808 215 L800 223 L792 215 Z" fill="#e8ecf2"/><circle cx="800" cy="215" r="5" fill="#e8ecf2"/><circle cx="800" cy="215" r="5" fill="none" stroke="#e8ecf2" class="ping"/></g><g class="packet"><circle r="10" fill="#ffb13b" fill-opacity=".15"/><circle r="5" fill="#ffb13b"/><animateMotion path="M495 262 L495 165 L580 165 L612 165 L712 165 L712 215 L800 215 L858 215" keyPoints="0.0000;0.1902;0.3569;0.3569;0.4196;0.4196;0.6157;0.7137;0.7137;0.8863;0.8863;1.0000;1.0000" keyTimes="0.0000;0.1333;0.2000;0.2500;0.2833;0.3167;0.4167;0.4583;0.4833;0.5667;0.6167;0.6833;1.0000" calcMode="linear" dur="12.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.69;0.7;1" dur="12.0s" repeatCount="indefinite"/></g><g class="packet"><circle r="22" fill="#4fd6ff" fill-opacity=".06" stroke="#4fd6ff" stroke-opacity=".45" stroke-dasharray="3 4"/><use href="#i-mastermind" x="-8" y="-8" width="16" height="16" fill="#4fd6ff"/><animateMotion path="M640 132 a40 28 0 1 0 80 0 a40 28 0 1 0 -80 0" dur="7s" repeatCount="indefinite"/></g></svg>

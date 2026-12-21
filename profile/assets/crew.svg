@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" width="900" height="340" role="img" aria-labelledby="t d"><title id="t">The Crew</title><desc id="d">Three roles, one plan. Field Agent (the hands): Walks in, picks locks and finds clues. Takes the loot and carries it out. Hacker (the systems): Walks in with a laptop. Unlocks doors and switches security off for a few seconds. Mastermind (the eyes &amp; the plan): Flies a drone that sees the security. Holds the map, every ID and the plan.</desc><defs><symbol id="i-agent" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2a5 5 0 1 1 0 10 5 5 0 0 1 0-10zM7.6 6.2h8.8v2.4H7.6z"/><path d="M3 22a9 8 0 0 1 18 0z"/></symbol><symbol id="i-hacker" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M4 3h16a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zm1 2v9h14V5z"/><path d="M6.6 7.2 7.8 6l3.5 3.5L7.8 13l-1.2-1.2 2.3-2.3zM12 11.4h5v1.6h-5zM1 17.5h22L21.5 21h-19z"/></symbol><symbol id="i-mastermind" viewBox="0 0 24 24"><path d="M6.4 5 12 10.6 17.6 5 19 6.4 13.4 12l5.6 5.6-1.4 1.4-5.6-5.6L6.4 19 5 17.6l5.6-5.6L5 6.4z"/><path d="M10.5 9.2h3a1.3 1.3 0 0 1 1.3 1.3v3a1.3 1.3 0 0 1-1.3 1.3h-3a1.3 1.3 0 0 1-1.3-1.3v-3a1.3 1.3 0 0 1 1.3-1.3z"/><path fill-rule="evenodd" d="M5.5 1.5a4 4 0 1 1 0 8 4 4 0 0 1 0-8zm0 2a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM18.5 1.5a4 4 0 1 1 0 8 4 4 0 0 1 0-8zm0 2a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM5.5 14.5a4 4 0 1 1 0 8 4 4 0 0 1 0-8zm0 2a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM18.5 14.5a4 4 0 1 1 0 8 4 4 0 0 1 0-8zm0 2a2 2 0 1 0 0 4 2 2 0 0 0 0-4z"/></symbol><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#0a0e17"/></linearGradient><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#ffffff" stroke-opacity=".035"/></pattern><linearGradient id="scan" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.05"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><filter id="glow" filterUnits="userSpaceOnUse" x="0" y="0" width="900" height="340"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><clipPath id="frame"><rect x="1" y="1" width="898" height="338" rx="20"/></clipPath></defs><style>
+    text { font-family: ui-sans-serif, -apple-system, "Segoe UI", Ubuntu, "Helvetica Neue", Arial, sans-serif; }
+    .h1, .kicker, .title, .meta, .more, .tag, .pill, .status, .mono { font-family: ui-monospace, "JetBrains Mono", "SFMono-Regular", Menlo, Consolas, monospace; }
+
+    .h1 { font-size: 22px; font-weight: 700; letter-spacing: 6px; fill: #e8ecf2; }
+    .kicker { font-size: 11px; letter-spacing: 2.5px; fill: #8a97ad; font-weight: 600; }
+    .status { font-size: 11px; letter-spacing: 1.5px; fill: #8a97ad; }
+    .title { font-size: 15px; font-weight: 700; letter-spacing: 2px; fill: #e8ecf2; }
+    .meta { font-size: 11px; letter-spacing: 1.5px; font-weight: 600; }
+    .role, .body { font-size: 13px; fill: #c9d2e0; }
+    .label { font-size: 13px; fill: #e8ecf2; font-weight: 500; }
+    .more { font-size: 12px; font-weight: 600; letter-spacing: 1px; }
+    .tag { font-size: 10px; letter-spacing: 2px; fill: #8a97ad; font-weight: 600; }
+    .pill { font-size: 9.5px; letter-spacing: 1px; font-weight: 700; }
+
+    .card { fill: #0f1724; stroke-opacity: .45; stroke-width: 1.2; }
+    .chip-bg { fill: #ffffff; fill-opacity: .045; stroke: #ffffff; stroke-opacity: .08; }
+    .chip-more { fill: none; stroke-dasharray: 4 4; stroke-opacity: .7; }
+
+    .ping {
+      transform-box: fill-box; transform-origin: center;
+      animation: ping 2s ease-out infinite;
+    }
+    .trace { fill: none; stroke-width: 1.2; stroke-linejoin: round; opacity: .18; }
+    .eq {
+      transform-box: fill-box; transform-origin: center;
+      animation: eq 1s ease-in-out infinite alternate;
+    }
+    .in { opacity: 0; animation: in .6s ease-out forwards; }
+    .sweep { animation: sweep 6s ease-in-out infinite; }
+    .travel {
+      fill: none; stroke-width: 2; stroke-linecap: round;
+      stroke-dasharray: 12 112;
+      animation: travel 5s linear infinite;
+    }
+
+    @keyframes ping {
+      0% { transform: scale(1); opacity: .9; }
+      100% { transform: scale(3.2); opacity: 0; }
+    }
+    @keyframes travel { from { stroke-dashoffset: 12; } to { stroke-dashoffset: -100; } }
+    @keyframes eq { from { transform: scaleY(.25); } to { transform: scaleY(1); } }
+    @keyframes in {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: none; }
+    }
+    @keyframes sweep {
+      0% { transform: translateY(-140px); }
+      100% { transform: translateY(480px); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+      .in, .lead { opacity: 1 !important; }
+      .packet { display: none; }
+    }
+    .demo { font-size: 12px; }
+    .pin { fill: #8a97ad; animation: pin 5s ease-in-out infinite; }
+    .typed {
+      transform-box: fill-box; transform-origin: left;
+      animation: typed 5s steps(14) infinite;
+    }
+    .reply { opacity: 0; animation: reply 5s infinite; }
+    .radar { animation: radar 3s linear infinite; }
+
+    @keyframes pin {
+      0%, 8% { transform: none; fill: #8a97ad; }
+      18%, 78% { transform: translateY(-7px); fill: #ffb13b; }
+      90%, 100% { transform: none; fill: #8a97ad; }
+    }
+    @keyframes typed {
+      0% { transform: scaleX(0); }
+      40%, 100% { transform: scaleX(1); }
+    }
+    @keyframes reply {
+      0%, 44% { opacity: 0; }
+      50%, 92% { opacity: 1; }
+      100% { opacity: 0; }
+    }
+    @keyframes radar { to { transform: rotate(360deg); } }</style><g clip-path="url(#frame)"><rect width="900" height="340" fill="url(#bg)"/><rect width="900" height="340" fill="url(#grid)"/><rect class="sweep" x="0" y="0" width="900" height="120" fill="url(#scan)"/></g><rect x="1" y="1" width="898" height="338" rx="20" fill="none" stroke="#3a4456"/><use href="#i-agent" x="40" y="30" width="26" height="26" fill="#e8ecf2"/><text x="78" y="52" class="h1">THE CREW</text><text x="80" y="72" class="kicker">THREE ROLES · ONE PLAN · NOBODY FINISHES ALONE</text><g class="in" style="animation-delay:0.10s"><rect x="40" y="92" width="262.67" height="220" rx="16" class="card" stroke="#ffb13b"/><use href="#i-agent" x="60" y="114" width="26" height="26" fill="#ffb13b"/><text x="98" y="128" class="title">FIELD AGENT</text><text x="98" y="146" class="meta" fill="#ffb13b">THE HANDS</text><rect x="258.67" y="125" width="3" height="6" rx="1.5" fill="#ffb13b" class="eq" style="animation-duration:0.45s;animation-delay:0.00s;transform-origin:center"/><rect x="264.67" y="121.5" width="3" height="13" rx="1.5" fill="#ffb13b" class="eq" style="animation-duration:0.45s;animation-delay:0.13s;transform-origin:center"/><rect x="270.67" y="123.5" width="3" height="9" rx="1.5" fill="#ffb13b" class="eq" style="animation-duration:0.45s;animation-delay:0.26s;transform-origin:center"/><rect x="276.67" y="120.5" width="3" height="15" rx="1.5" fill="#ffb13b" class="eq" style="animation-duration:0.45s;animation-delay:0.39s;transform-origin:center"/><text x="60" y="180" class="body">Walks in, picks locks and finds</text><text x="60" y="199" class="body">clues. Takes the loot and carries</text><text x="60" y="218" class="body">it out.</text><rect x="56" y="242" width="230.67" height="52" rx="10" class="chip-bg"/><rect x="72" y="264" width="8" height="14" rx="2" class="pin" style="animation-delay:0.00s"/><rect x="86" y="264" width="8" height="14" rx="2" class="pin" style="animation-delay:0.35s"/><rect x="100" y="264" width="8" height="14" rx="2" class="pin" style="animation-delay:0.70s"/><rect x="114" y="264" width="8" height="14" rx="2" class="pin" style="animation-delay:1.05s"/><rect x="128" y="264" width="8" height="14" rx="2" class="pin" style="animation-delay:1.40s"/><path d="M66.0 281.0 h78" stroke="#ffb13b"/><text x="272.67" y="272" text-anchor="end" class="mono demo" fill="#8a97ad">picking lock 2A</text></g><g class="in" style="animation-delay:0.25s"><rect x="318.67" y="92" width="262.67" height="220" rx="16" class="card" stroke="#5ce08a"/><use href="#i-hacker" x="338.67" y="114" width="26" height="26" fill="#5ce08a"/><text x="376.67" y="128" class="title">HACKER</text><text x="376.67" y="146" class="meta" fill="#5ce08a">THE SYSTEMS</text><rect x="537.33" y="125" width="3" height="6" rx="1.5" fill="#5ce08a" class="eq" style="animation-duration:0.55s;animation-delay:0.00s;transform-origin:center"/><rect x="543.33" y="121.5" width="3" height="13" rx="1.5" fill="#5ce08a" class="eq" style="animation-duration:0.55s;animation-delay:0.13s;transform-origin:center"/><rect x="549.33" y="123.5" width="3" height="9" rx="1.5" fill="#5ce08a" class="eq" style="animation-duration:0.55s;animation-delay:0.26s;transform-origin:center"/><rect x="555.33" y="120.5" width="3" height="15" rx="1.5" fill="#5ce08a" class="eq" style="animation-duration:0.55s;animation-delay:0.39s;transform-origin:center"/><text x="338.67" y="180" class="body">Walks in with a laptop. Unlocks</text><text x="338.67" y="199" class="body">doors and switches security off</text><text x="338.67" y="218" class="body">for a few seconds.</text><rect x="334.67" y="242" width="230.67" height="52" rx="10" class="chip-bg"/><clipPath id="hack-typed"><rect x="362.67" y="258" width="112" height="20" class="typed"/></clipPath><text x="348.67" y="272" class="mono demo" fill="#5ce08a">$</text><text x="362.67" y="272" class="mono demo" clip-path="url(#hack-typed)"><tspan fill="#e8ecf2">unlock door 2B</tspan></text><g class="reply"><text x="551.33" y="272" text-anchor="end" class="mono demo" fill="#5ce08a">✓ open · 5s</text></g></g><g class="in" style="animation-delay:0.40s"><rect x="597.33" y="92" width="262.67" height="220" rx="16" class="card" stroke="#4fd6ff"/><use href="#i-mastermind" x="617.33" y="114" width="26" height="26" fill="#4fd6ff"/><text x="655.33" y="128" class="title">MASTERMIND</text><text x="655.33" y="146" class="meta" fill="#4fd6ff">THE EYES &amp; THE PLAN</text><rect x="816" y="125" width="3" height="6" rx="1.5" fill="#4fd6ff" class="eq" style="animation-duration:0.65s;animation-delay:0.00s;transform-origin:center"/><rect x="822" y="121.5" width="3" height="13" rx="1.5" fill="#4fd6ff" class="eq" style="animation-duration:0.65s;animation-delay:0.13s;transform-origin:center"/><rect x="828" y="123.5" width="3" height="9" rx="1.5" fill="#4fd6ff" class="eq" style="animation-duration:0.65s;animation-delay:0.26s;transform-origin:center"/><rect x="834" y="120.5" width="3" height="15" rx="1.5" fill="#4fd6ff" class="eq" style="animation-duration:0.65s;animation-delay:0.39s;transform-origin:center"/><text x="617.33" y="180" class="body">Flies a drone that sees the</text><text x="617.33" y="199" class="body">security. Holds the map, every ID</text><text x="617.33" y="218" class="body">and the plan.</text><rect x="613.33" y="242" width="230.67" height="52" rx="10" class="chip-bg"/><circle cx="651.33" cy="268" r="19" fill="none" stroke="#4fd6ff" stroke-opacity=".35"/><circle cx="651.33" cy="268" r="9.5" fill="none" stroke="#4fd6ff" stroke-opacity=".35"/><path d="M651.3333333333334 268.0 L670.3333333333334 268.0 A19 19 0 0 0 664.8233333333334 254.51 Z" fill="#4fd6ff" fill-opacity=".35" class="radar" style="transform-origin:651.3333333333334px 268.0px"/><circle cx="660.33" cy="260" r="2" fill="#ff3b3b"/><circle cx="660.33" cy="260" r="2" fill="none" stroke="#ff3b3b" class="ping"/><circle cx="640.33" cy="273" r="2" fill="#ff3b3b"/><circle cx="640.33" cy="273" r="2" fill="none" stroke="#ff3b3b" class="ping" style="animation-delay:0.7s"/><circle cx="655.33" cy="280" r="2" fill="#ff3b3b"/><circle cx="655.33" cy="280" r="2" fill="none" stroke="#ff3b3b" class="ping" style="animation-delay:1.4s"/><text x="830" y="272" text-anchor="end" class="mono demo" fill="#8a97ad">3 lasers · 1 camera</text></g></svg>
