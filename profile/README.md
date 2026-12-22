@@ -8,4 +8,8 @@
 
 <img src="assets/stack.svg" width="100%" alt="Built with Unreal Engine 5, C++, Steam, Blender, Python, Penpot, Jenkins and Bash." />
 
+**[splitdirective.com](https://splitdirective.com)** · [contact@splitdirective.com](mailto:contact@splitdirective.com) · [press@splitdirective.com](mailto:press@splitdirective.com)
+
+[X](https://x.com/SplitDirective) · [Bluesky](https://bsky.app/profile/splitdirective.com) · [TikTok](https://www.tiktok.com/@splitdirective) · [Reddit](https://www.reddit.com/user/SplitDirective/)
+
 </div>
